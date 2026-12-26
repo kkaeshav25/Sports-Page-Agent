@@ -1,0 +1,7 @@
+requests
+feedparser
+tzdata
+flask
+waitress
+python-dotenv
+

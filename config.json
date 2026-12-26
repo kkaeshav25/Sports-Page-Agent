@@ -1,0 +1,18 @@
+{
+  "timezone": "America/Detroit",
+  "news_hours": 36,
+  "sections": [
+    {"name": "Michigan football", "path": "football/college-football", "team_id": "130",
+     "query": "\"Michigan Wolverines\" football"},
+    {"name": "Detroit Tigers", "path": "baseball/mlb", "team_id": "6", "injuries": true,
+     "query": "\"Detroit Tigers\""},
+    {"name": "Manchester City", "path": "soccer/eng.1", "team_id": "382",
+     "also": ["soccer/uefa.champions", "soccer/eng.fa", "soccer/eng.league_cup"],
+     "query": "\"Manchester City\" men"},
+    {"name": "NFL", "path": "football/nfl", "injuries": true, "favorite_teams": ["Detroit Lions"],
+     "query": "NFL"},
+    {"name": "Men's cricket", "cricket": true, "favorite_teams": ["India", "Australia", "England", "South Africa", "New Zealand"],
+     "query": "men's international cricket",
+     "feeds": ["https://www.espncricinfo.com/rss/content/story/feeds/0.xml"]}
+  ]
+}
